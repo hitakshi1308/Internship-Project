@@ -1,0 +1,425 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+/* CSS for homepage */
+.hero-img{
+    aspect-ratio: 1/1;
+    background-image: url(/portfolio/images/fashion-shoes-sneakers.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(245,77,61,0.85);  
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 15px;
+}
+
+.navbar{
+    margin: 15px 0px;
+    width:100%;
+    height: 50px;
+    border-radius: 25px;
+    background-color: #faf7f3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav-logo{
+    height: 40px;
+    margin: 0px 5px;
+}
+.nav-links{
+    width: 70%;
+    text-align: center;
+    font-size: 0.85rem;
+}
+.nav-links a{
+    text-decoration: none;
+    margin: 0px 12px;
+    color: black;
+}
+.nav-links a:hover{
+    color: #f54d3d;
+}
+.nav-profile{
+    height: 35px;
+    width: 110px;
+    margin: 0px 5px;
+    border-radius: 20px;
+    background-color: #f54d3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.profile a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+.profile i{
+    padding: 0px 5px;
+}
+
+.main{
+    padding: 125px 0px;
+    text-align: center;
+    color: white;
+    /* position: fixed; */
+}
+.p-line{
+    font-size: 0.85rem;
+    margin: 20px 0px;
+    color: rgba(255, 255, 255, 0.85);
+}
+#p-line2{
+    font-size: 3rem;
+    font-weight: 700;
+    padding: 10px 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+}
+.btn-2{
+    margin: 30px 5px;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+.btn-2:hover{
+    background-color: #f0ccb0;
+    border: 2px solid white;
+}
+
+
+/* CSS for login or registeration */
+.form{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login{
+    height: 385px;
+    width: 350px;
+    padding: 10px 0px;
+    background-color: rgba(255,255,255,0.7);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    text-align: center;
+    padding-top: 5px;
+}
+.input-box{
+    display: flex;
+    margin: 5px 15px;  
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+.input-box i{
+    font-size: 20px;
+}
+.input-box input{
+    height: 35px;
+    width: 89%;
+    background-color:rgb(255,255,255,0.0);
+    border: none;
+    border-bottom:2px solid black ;
+    font-size: 16px;
+    padding: 15px 8px 5px 2px;
+}
+.rem-for{
+    margin: 10px 15px;
+    font-size: 0.85rem;
+    display: flex;
+}
+.rem-for span{
+    margin-right: 80px;
+}
+.rem-for a{
+    color: black;
+    text-decoration: none;
+}
+.btn{
+    height: 40px;
+    width: 91.5%;
+    margin: 15px 15px;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: #4287f5;
+    color: white;
+}
+.btn:hover{
+    background-color: rgba(66, 135, 245,0.8);
+}
+.p{ 
+    text-align: center;
+    margin: 12px 15px;
+    font-size: 0.89rem;
+}
+.p a{
+    color: black;
+    text-decoration:none ;
+    font-weight: 600;
+}
+.p a:hover{
+    color:#4287f5;
+}
+
+
+.registration{
+    height: 420px;
+    width: 350px;
+    padding: 10px 0px;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+.terms-con{
+    margin: 10px 15px;
+    font-size: 0.85rem;
+    display: flex;
+}
+.registration p{ 
+    text-align: center;
+    font-size: 0.89rem;
+    margin: 0px 15px;
+}
+p a{
+    color: black;
+    text-decoration:none ;
+    font-weight: 600;
+}
+
+
+/* CSS for product display */
+.product{
+    width: 100%;
+    position: relative;
+    padding: 0px 150px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.box-container{
+    width: 150px;
+    margin: 10px 5px;
+}
+.box{
+    text-align: center;
+}
+.box a{
+    text-decoration: none;
+    color: black;
+    font-size: 0.7rem;
+}
+.box img{
+    margin: 0px 0px 5px;
+}
+.btn-1{
+    margin: 20px 0px 0px;
+    display: flex;
+    justify-content: center;
+}
+a > .exp-cat{
+    color: black;
+    border: 2px solid black;
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 10px 0px 0px 0px;
+    font-size: 0.8rem;
+}
+.exp-cat:hover{
+    background-color: rgba(245, 77, 61,0.2);
+}
+.edition-con{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-evenly;
+}
+.premium-edi{
+    width: 37%;
+    display: inline-block;
+    padding: 10px 0px 0px;
+    margin: 50px 20px 0px;  
+}
+.btn-3{
+    width: 100%;
+    border: 2px solid rgba(245, 77, 61,0.6);
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 0.8rem;
+    padding: 15px 0px;
+    border-radius: 5px;
+    color: rgba(245, 77, 61,0.6);
+    margin: 20px 0px 10px;
+}
+.premium-edi-img{
+    height: 200px;
+    display: inline-block;
+    margin: 50px 20px 0px;
+}
+.para-prem{
+    font-size: 40px;
+    font-weight: 500;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    padding: 0px 0px 20px;
+}
+.prem-text{
+    display: flex;
+}
+.find-us,.GIT{
+    padding: 10px 20px 0px 0px;
+}
+.find-us span,.GIT span{
+    font-size: 18px;
+    font-weight: 700;
+    margin: 15px 0px;
+}
+.find-us p,.GIT p{
+    padding: 15px 0px;
+    font-size: 0.8rem;
+}
+
+.sneaker-showcase{
+    width: 37%;
+    display: inline-block;
+    padding: 10px 0px 0px;
+    margin: 50px 32px 0px;
+}
+.showcase{
+    width: 100%;
+    margin: 15px 0px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.showcase-box{
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0px;
+    
+}
+.showcase-box img{
+    width:350px;
+    border-radius: 5px; 
+}
+.showcase-span{
+    padding: 15px 0px 20px;
+}
+.showcase-span:hover{
+    border-bottom: 2px solid gray;
+}
+
+/* trending section css */
+.trending-now{
+    margin: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.trending-now h3{
+    padding: 10px 0px;
+}
+.trend-container{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.trending-box{
+    margin: 15px 15px;
+}    
+.trending-img{
+    width: 175px;
+    height: 175px;
+    border-radius: 5px;
+}
+.descri{
+    padding: 8px 0px 0px 0px;
+}
+.descri-price{
+    font-size: 0.7rem;
+    padding: 8px 0px;
+    
+}
+.add-to-cart{
+    padding: 5px 20px;
+    border-radius: 5px;
+    background-color: white;
+    
+}
+.add-to-cart:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+/* css for footer */
+.foot{
+    width: 100%;
+    background-color: #f54d3d;
+    color: white;
+    padding-top: 5px;
+}
+.foot-panel4{
+    height: 65px;
+    color: #dddddd;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.8rem;
+}
+.foot-panel4 a{
+    color: #dddddd;
+    text-decoration: none;
+    padding: 0px 7.2px;
+}
+.foot-panel4 a:hover{
+    text-decoration: underline;
+}
+
+/* About Us page css */
+.about-cont{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px 20px;
+}
+.about-content{
+    width: 40%;
+}
+.about-img img{
+    width: 400px;
+    border-radius: 5px;
+}
+#about-title{
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+#about-msg{
+    font-size: 14px;
+    text-align: justify;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyCart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="container-left">
+    <div class="free-shipping-message">
+      <p>Add <span class="highlighted-amount">$161.00</span> to cart and get free shipping!</p>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+    
+    <form action="#" class="cart-form">
+      <div class="cart-grid-labels">
+        <span>Product</span>
+        <span>Price</span>
+        <span>Quantity</span>
+        <span>Subtotal</span>
+      </div>
+
+      <div class="coupon-section">
+        <input type="text" placeholder="Coupon Code" class="coupon-input" />
+        <button type="button" class="btn apply-coupon-btn">Apply Coupon</button>
+        <button type="button" class="btn update-cart-btn">Update Cart</button>
+      </div>
+
+    </form>
+  </div>
+
+    <div class="cart-right">
+      <h3>Cart Totals</h3>
+      <hr>
+      <p>Subtotal: <span id="subtotal">$0.00</span></p>
+      <hr>
+      <p>Shipping: 
+        <span><label> Fast Cargo : $15.00 <input type="checkbox" id="shippingCheck"></label></span>
+      </p>
+      <hr>
+      <p>Total: <strong id="total">$0.00</strong></p>
+      <button class="proceed-button">Proceed to checkout</button>
+    </div>
+  </div>
+  </div>
+</body>
+</html>
+
